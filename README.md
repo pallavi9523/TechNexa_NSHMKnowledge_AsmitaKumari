@@ -151,7 +151,7 @@ Execute the notebook cells step by step to perform data preprocessing, feature e
 
 **Pallavi Shree**
 
-BCA Final Year  
+BCA Student  
 Bhawanipur Global Campus, Kolkata
 
 ---
